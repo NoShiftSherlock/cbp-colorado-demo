@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="assets/icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bowlby+One+SC&family=Special+Elite&display=swap"><link rel="stylesheet" href="styles.css?v=2"><title>Shop | The Curated Barrel Project | Colorado delivery demo</title></head><body>
+<div class="url"><div class="wrap"><span>shop.thecuratedbarrelproject.com</span></div></div>
+<div class="leave"><div class="wrap"><span>You've left thecuratedbarrelproject.com. Every bottle here is sold and delivered by a licensed Colorado liquor store.</span><a href="index.html">Back to main site</a></div></div>
+<header class="head"><div class="wrap"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="The Curated Barrel Project" width="158" height="69"></a></div></header>
+<main class="wrap"><div class="shop" id="shop"><div>
+<form class="step" id="s1" novalidate><h2>1. Who and where</h2><p class="s">You must be 21 or older. We use your address to find stores that deliver to you.</p>
+<div class="f"><label class="w">Full name<input id="nm" autocomplete="off"></label><label>Date of birth<input id="dob" type="date"></label><label>ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="off"></label><label class="w">Delivery address<input id="ad" autocomplete="off"></label></div>
+<p class="msg" id="m1" role="status"></p><p style="margin:16px 0 0;display:flex;gap:20px;flex-wrap:wrap"><button class="btn">Find stores</button><button type="button" class="btn link" id="smp">Fill in a sample Denver customer</button></p></form>
+<section class="step off" id="s2"><h2>2. Pick your bottles</h2><p class="s">750ml each.</p><div id="items"></div></section>
+<section class="step off" id="s3"><h2>3. Choose your store</h2><p class="s">These stores deliver to your address, listed A to Z. The store you choose is the seller.</p><div id="stores"></div></section>
+<form class="step off" id="s4" novalidate><h2>4. Delivery and payment</h2><p class="s" id="seller"></p>
+<div class="f"><label class="w">Delivery window<select id="win"></select></label></div>
+<div class="pay"><label>Card number<input value="Demo only" disabled></label><label>Expiry<input value="MM / YY" disabled></label><label>CVC<input value="123" disabled></label></div>
+<label class="ck"><input type="checkbox" id="ok"><span id="oktx"></span></label><button class="btn" id="place" disabled>Place demo order</button></form></div>
+<aside class="sum" id="sum"></aside></div>
+<section class="step done" id="done" style="margin:38px 0 70px" hidden></section></main>
+<footer class="foot"><div class="wrap"><p>Private concept by AccelPay, shared for discussion. Not live, and no orders or payments are taken.</p><p>Stores are examples and have not agreed to carry these bottles. Prices, fees, taxes, delivery areas and times are illustrative. The store sets the final price.</p></div></footer>
+<script src="data.js?v=2"></script><script src="shop.js?v=2"></script></body></html>

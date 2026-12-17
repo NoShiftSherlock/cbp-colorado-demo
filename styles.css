@@ -1,0 +1,31 @@
+:root{--or:#ef5006;--ink:#242529;--gr:#9aba89;--line:#dedede;--disp:"Bowlby One SC",Impact,sans-serif;--type:"Special Elite","Courier New",monospace;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box}body{margin:0;font:17px/1.5 var(--type);color:var(--ink);background:#f6f5f2}
+a{color:inherit}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+h1,h2,h3{margin:0;line-height:1.05}:focus-visible{outline:3px solid var(--gr);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.head{background:#fff;border-bottom:1px solid var(--line)}.head .wrap{display:flex;align-items:center;gap:26px;min-height:92px}
+.head .logo img{width:158px}.head nav{display:flex;gap:22px;margin-left:auto;font-size:15px;text-transform:uppercase}.head nav a{text-decoration:none}.head nav a:hover{color:var(--or)}
+.btn{display:inline-block;background:var(--or);color:#fff;border:0;padding:13px 24px;font:500 18px/1.1 var(--cond);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn:hover{background:#c94204}.btn[disabled]{background:#b9b9b9;cursor:not-allowed}.btn.alt{background:var(--ink)}.btn.link{background:none;color:var(--ink);text-decoration:underline;padding:13px 0}
+.hero{background:#1a0d06 url(assets/fire.jpg) center/cover;color:#fff;padding:92px 0 104px;text-align:center}.hero h1{font:400 clamp(44px,9vw,112px)/.93 var(--disp)}
+.hero p{display:inline-block;margin:16px 0 0;background:#1c1c1f;color:var(--gr);font-size:clamp(22px,4vw,44px);line-height:1.1;padding:12px 18px 6px;transform:rotate(2deg)}
+.sec{padding:60px 0}.sec h2{font:400 clamp(30px,5vw,50px)/1 var(--disp);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{background:#fff;border:2px solid var(--ink);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}.card .b{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}.card h3{font:700 27px/1 var(--cond);text-transform:uppercase}
+.card .m{font-size:15px;color:#55565b}.card p{margin:0;font-size:16px}.card .p{font:700 25px/1 var(--cond);margin-top:auto;padding-top:8px}
+.leave{background:var(--ink);color:#fff;font-size:15px}.leave .wrap{padding-top:11px;padding-bottom:9px;display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
+.url{background:#e9e9ea;font:14px/1 ui-monospace,Menlo,monospace;color:#333;border-bottom:1px solid #cfcfd2}.url .wrap{padding-top:9px;padding-bottom:9px}.url span{display:inline-block;background:#fff;border-radius:14px;padding:8px 16px}
+.shop{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:36px;padding:38px 0 70px;align-items:start}
+.step{background:#fff;border:2px solid var(--ink);padding:24px;margin-bottom:22px}.step.off{opacity:.45;pointer-events:none}.step h2{font:700 29px/1 var(--cond);text-transform:uppercase;margin-bottom:6px}.step .s{margin:0 0 18px;font-size:16px;color:#4b4c51}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:14px}.f .w{grid-column:1/-1}.f label{font-size:14px}.f input,.f select,.pay input{display:block;width:100%;min-width:0;border:1.5px solid #8b8c91;background:#fff;padding:11px 12px 9px;margin-top:4px;border-radius:0}
+.msg{margin:14px 0 0;padding:12px 14px 9px;font-size:16px;border-left:5px solid var(--or);background:#fdf0ea}.msg.ok{border-color:#6f9a5a;background:#eff5ec}.msg:empty{display:none}
+.it{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.it:first-child{border-top:0}.it img{width:76px;height:76px;object-fit:cover}.it b{font:700 21px/1.1 var(--cond);text-transform:uppercase;display:block}.it small{font-size:14px;color:#55565b}
+.q{display:flex;border:1.5px solid var(--ink)}.q button{width:42px;height:42px;border:0;background:#fff;font-size:20px;cursor:pointer}.q span{width:34px;text-align:center;line-height:45px}
+.st{display:block;border:1.5px solid #8b8c91;padding:15px 16px 13px;margin-top:11px;cursor:pointer;display:grid;grid-template-columns:24px 1fr auto;gap:10px}.st:has(input:checked){border:2.5px solid var(--or);background:#fff8f5}.st input{width:19px;height:19px;accent-color:var(--or);margin:3px 0 0}.st b{font:700 22px/1.1 var(--cond)}.st small{display:block;font-size:15px;color:#4b4c51}.st .r{text-align:right}
+.sum{position:sticky;top:18px;background:var(--ink);color:#fff;padding:24px}.sum h2{font:700 25px/1 var(--cond);text-transform:uppercase;margin-bottom:14px}.sum .row{display:flex;justify-content:space-between;gap:14px;font-size:16px;padding:5px 0}.sum .tot{border-top:1px solid #66676c;margin-top:9px;padding-top:13px;font-size:20px}.sum .sel{background:#fff;color:var(--ink);padding:13px 14px 10px;margin-bottom:14px;font-size:15px}.sum .sel b{font:700 22px/1.1 var(--cond);display:block}
+.pay{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:16px 0}.pay label{font-size:14px}.ck{display:flex;gap:11px;font-size:16px;margin:8px 0 18px}.ck input{width:20px;height:20px;flex:none;accent-color:var(--or)}
+.rule{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--ink);font-size:16px}.rule th{background:var(--ink);color:#fff;text-align:left;font:600 19px/1 var(--cond);letter-spacing:.04em;padding:12px 14px}.rule td{padding:13px 14px 10px;border-top:1px solid var(--line);vertical-align:top;width:50%}
+.done ol{padding-left:22px}.done li{margin:9px 0}.foot{background:var(--ink);color:#cfcfd2;font-size:14px;padding:26px 0}.foot p{margin:0 0 6px;max-width:840px}
+[hidden]{display:none!important}
+@media(max-width:860px){.shop{grid-template-columns:minmax(0,1fr)}.sum{position:static}.grid{grid-template-columns:1fr}.head nav{display:none}.head .btn{margin-left:auto}.hero{padding:70px 0}}
+@media(max-width:520px){.f,.pay{grid-template-columns:1fr}.step{padding:18px}.it{grid-template-columns:60px minmax(0,1fr)}.it img{width:60px;height:60px}.it .q{grid-column:2;justify-self:start}.st{grid-template-columns:24px minmax(0,1fr)}.st .r{grid-column:2;text-align:left}.rule,.rule tbody,.rule tr,.rule td{display:block;width:100%}.rule thead{display:none}.rule td+td{border-top:0;padding-top:0}.rule td:first-child{font-weight:700}.sec{padding:42px 0}}

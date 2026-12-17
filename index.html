@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="assets/icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bowlby+One+SC&family=Special+Elite&display=swap"><link rel="stylesheet" href="styles.css?v=2"><title>The Curated Barrel Project | Colorado delivery demo</title></head><body>
+<div class="url"><div class="wrap"><span>thecuratedbarrelproject.com</span></div></div>
+<header class="head"><div class="wrap"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="The Curated Barrel Project" width="158" height="69"></a><nav><a href="#whiskeys">The Whiskeys</a><a href="#how">Colorado delivery</a></nav><a class="btn" href="shop.html">Buy now</a></div></header>
+<section class="hero"><div class="wrap"><h1>Whiskey for<br><span style="white-space:nowrap">do-it-alls.</span></h1><br><p>Not know-it-alls.</p></div></section>
+<main>
+<section class="sec" id="whiskeys"><div class="wrap"><h2>The Whiskeys</h2><div class="grid" id="cards"></div></div></section>
+<section class="sec" id="how" style="padding-top:0"><div class="wrap"><h2>How Colorado orders work</h2>
+<table class="rule"><thead><tr><th>Colorado rule (Regulation 47-426, effective January 1, 2026)</th><th>How this shop would handle it</th></tr></thead><tbody>
+<tr><td>The store, or an ordering service acting as its agent, takes the order.</td><td>AccelPay takes the order as the store's agent. The store gives the state a copy of that agreement before its first order.</td></tr>
+<tr><td>The customer gives their name, date of birth and delivery address, and must be 21 or older.</td><td>All three are collected before any store is shown. Anyone under 21 is stopped there.</td></tr>
+<tr><td>The ordering service can't steer customers to one store.</td><td>The customer sees every store that delivers to them and picks one. Nothing is preselected.</td></tr>
+<tr><td>Payment goes directly to the selling store. A card processor can be used.</td><td>The store is the seller on the checkout and the receipt. CBP never takes the payment.</td></tr>
+<tr><td>The ordering service is paid a flat fee by the store, not a percentage of sales.</td><td>AccelPay would be paid a flat fee for Colorado orders.</td></tr>
+<tr><td>A store employee aged 21 or older delivers, in a vehicle the store owns or leases.</td><td>The store's own staff deliver. No couriers, UPS or FedEx.</td></tr>
+<tr><td>The person delivering checks the recipient is 21 or older and logs their name and ID number.</td><td>The store's driver checks ID at the door. No ID, no delivery.</td></tr>
+</tbody></table></div></section></main>
+<footer class="foot"><div class="wrap"><p>Private concept by AccelPay, shared for discussion. Not live, and no orders or payments are taken. This is not legal advice.</p><p>The Curated Barrel Project name, logo and photos belong to their owner.</p></div></footer>
+<script src="data.js?v=2"></script><script>
+document.getElementById('cards').innerHTML=P.map(p=>`<article class="card"><img src="assets/${p.i}" alt="${p.n} bottle" width="700" height="700"><div class="b"><h3>${p.n}</h3><div class="m">${p.m}</div><p>${p.d}</p><div class="p">$${p.p}</div><a class="btn" href="shop.html?b=${p.id}">Buy in Colorado</a></div></article>`).join('')
+</script></body></html>
